@@ -1,0 +1,92 @@
+{
+ "checkpoint": "runs/stt_v2/latest.pt",
+ "step": 83880,
+ "epoch": 40,
+ "decoding": "greedy CTC, no language model",
+ "results": {
+  "dev-clean": {
+   "utterances": 2703,
+   "words": 54402,
+   "errors": 6692,
+   "wer": 0.123,
+   "seconds": 141,
+   "examples": [
+    [
+     "i've given my orders sir",
+     "i've given my order sir"
+    ],
+    [
+     "why don't you move the pony",
+     "wy don't she move the pony"
+    ],
+    [
+     "the whole thing was a trifle odd",
+     "the whole thing was a trifle a lodde"
+    ]
+   ]
+  },
+  "dev-other": {
+   "utterances": 2864,
+   "words": 50948,
+   "errors": 15999,
+   "wer": 0.314,
+   "seconds": 16,
+   "examples": [
+    [
+     "well my dear what is it",
+     "well my dear what is it"
+    ],
+    [
+     "oh the thieves he cried",
+     "oh the she cried"
+    ],
+    [
+     "that's right cried griggs",
+     "more"
+    ]
+   ]
+  },
+  "test-clean": {
+   "utterances": 2620,
+   "words": 52576,
+   "errors": 6760,
+   "wer": 0.1286,
+   "seconds": 16,
+   "examples": [
+    [
+     "will you forgive me now",
+     "will you forgive me now"
+    ],
+    [
+     "paul sticks to his theme",
+     "pal stecks to his theme"
+    ],
+    [
+     "there is no fear of that sir",
+     "there's no fear of that sir"
+    ]
+   ]
+  },
+  "test-other": {
+   "utterances": 2939,
+   "words": 52343,
+   "errors": 16827,
+   "wer": 0.3215,
+   "seconds": 11,
+   "examples": [
+    [
+     "have you been in europe",
+     "isby you"
+    ],
+    [
+     "you will remove your bell",
+     ""
+    ],
+    [
+     "well you never see im",
+     "my"
+    ]
+   ]
+  }
+ }
+}
